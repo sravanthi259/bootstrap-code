@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Book REad</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./login.html">Login</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiySZcYsEXKVA_aElM0lyHzechGh-_2HL_oQ&s" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Book collection</h5>
+        <p class="card-text">Browse a wide collection of books across different genres,authors,and languages</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqfMtSXk1QapjfyUb0Q5AI5jjagMYPVOk8TQ&s" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Reading Categories</h5>
+        <p class="card-text">Browse books by category, such as fiction, non-fiction, science, history, and more.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="data:image/png;base64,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" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Dashboard</h5>
+        <p class="card-text">Track your reading progress, set goals, and manage your reading list.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://i.pinimg.com/222x/89/88/87/898887dd8676c6874e1459cd4a4fa60d.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Author Spotlight</h5>
+        <p class="card-text">Discover new authors and explore their works through our author spotlight feature.</p>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
